@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI People Detection Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 class="title">👁️ AI People Detection</h1>
+
+  <div class="main-container">
+    <!-- Image Detection Section -->
+    <div class="section-box">
+      <h2>🖼️ Image Detection</h2>
+      <input type="file" id="imageUpload" accept="image/*" />
+      <button onclick="detectImage()">Detect People</button>
+      <p id="imageResult"></p>
+      <canvas id="imageCanvas"></canvas>
+    </div>
+
+    <!-- Video Detection Section -->
+    <div class="section-box">
+      <h2>🎥 Video Detection</h2>
+      <input type="file" id="videoUpload" accept="video/*" />
+      <button onclick="detectVideo()">Detect People</button>
+      <p id="videoResult"></p>
+      <video id="video" controls></video>
+      <canvas id="videoCanvas"></canvas>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+  <script src="script.js"></script>
+</body>
+</html>
